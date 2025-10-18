@@ -1,0 +1,12 @@
+{
+  "name": "com.nonsliep.core",
+  "version": "1.0.0",
+  "displayName": "Nonsliep Studio Core",
+  "description": "Nonsliep Studio의 핵심 패키지입니다.",
+  "unity": "2019.1",
+  "keywords": [],
+  "author": {
+    "name": "Nonsliep Studio",
+    "email": "nonsliep.studio@gmail.com"
+  }
+}
